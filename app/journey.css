@@ -1,0 +1,658 @@
+.homeControls,
+.homeControls button,
+.briefTop,
+.briefStats,
+.briefStats span,
+.briefBottom,
+.briefBottom button,
+.seq,
+.seq span,
+.seq b,
+.alternates button > span,
+.alternates small,
+.howRow,
+.howRow button,
+.stepLabel,
+.alight,
+.walkBody a,
+.sumrow,
+.noteBox button,
+.mapOverview,
+.mapGuide,
+.nextStep,
+.prevStep,
+.stepTag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.homeControls {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+.homeControls button {
+  background: #f0f5f5;
+  color: #24546a;
+  font-weight: 600;
+  padding: 9px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.homeControls button:hover,
+.howRow button:hover,
+.prevStep:hover {
+  background: #e3f4ee;
+  color: #00604c;
+}
+.routeBusy {
+  padding: 15% 5%;
+  text-align: center;
+}
+.routeBusy .spin {
+  margin: 0 auto 15px;
+  color: var(--green);
+}
+.routeBusy p {
+  margin: 9px 0 18px;
+  font-size: 14px;
+}
+.routeBusy button {
+  margin: auto;
+}
+.withTrip aside {
+  padding-top: 22px;
+}
+.withTrip .smallTitle {
+  font-size: 22px;
+  line-height: 1.3;
+  margin: 14px 0 18px;
+}
+.roadmap {
+  font-size: 14px;
+  line-height: 1.45;
+  padding-bottom: 22px;
+}
+.tripBrief {
+  background: linear-gradient(108deg, #effbf6, #f6fbfa);
+  border: 1px solid #ccebe1;
+  border-radius: 16px;
+  padding: 16px 17px 11px;
+}
+.briefTop,
+.briefBottom,
+.alternates button > span,
+.howRow,
+.sumrow {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.briefTop strong,
+.sumrow strong {
+  font-size: 21px;
+  font-weight: 750;
+  color: #006c52;
+  letter-spacing: -0.55px;
+}
+.seq {
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.seq span {
+  gap: 4px;
+  color: #788b98;
+}
+.seq b {
+  border-radius: 7px;
+  font-size: 13px;
+  padding: 5px 8px;
+  gap: 5px;
+  line-height: 1.25;
+  color: white;
+}
+.briefStats {
+  gap: 12px 19px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  font-weight: 540;
+  color: #3b5362;
+  margin: 12px 0;
+}
+.briefStats svg {
+  color: #577382;
+}
+.briefBottom {
+  padding-top: 10px;
+  border-top: 1px solid #d5eae2;
+  font-size: 12px;
+  color: #526a70;
+}
+.briefBottom button,
+.howRow button,
+.detailLink,
+.noteBox button {
+  color: #007557;
+  font-size: 12.5px;
+  font-weight: 650;
+}
+.briefBottom button:hover,
+.detailLink:hover,
+.noteBox button:hover {
+  text-decoration: underline;
+}
+.alternates {
+  display: grid;
+  margin-top: 10px;
+  gap: 7px;
+}
+.alternates button {
+  padding: 13px;
+  border: 1px solid #dce5e9;
+  border-radius: 12px;
+  text-align: start;
+}
+.alternates button:hover,
+.alternates button[aria-pressed="true"] {
+  border-color: #049c74;
+  background: #f3faf7;
+}
+.alternates small {
+  margin-top: 6px;
+  font-size: 12px;
+  color: #445972;
+}
+.alternates .warning {
+  color: #994419;
+}
+.howRow {
+  margin: 21px 0 10px;
+}
+.howRow h2 {
+  font-size: 17px;
+  letter-spacing: -0.4px;
+}
+.howRow button {
+  padding: 7px 8px;
+  background: #f1f6f5;
+  border-radius: 9px;
+}
+.journeySteps {
+  position: relative;
+}
+.stopStep {
+  position: relative;
+  padding: 13px 9px 15px 47px;
+  padding-inline: 47px 9px;
+  border-radius: 14px;
+  isolation: isolate;
+  overflow-wrap: anywhere;
+}
+.stopStep:before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 18px;
+  top: 30px;
+  height: 100%;
+  border-inline-start: 3px solid var(--tint);
+  opacity: 0.72;
+  z-index: -1;
+}
+.step-walk:before,
+.step-change:before {
+  border-inline-start-style: dashed;
+}
+.stopStep:last-child:before {
+  display: none;
+}
+.stopStep.active {
+  background: color-mix(in srgb, var(--tint) 6%, white);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--tint) 30%, white);
+}
+.focusStep {
+  width: 100%;
+  text-align: start;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 4px 8px;
+}
+.focusStep:hover strong,
+.focusStep:hover .zoomStage,
+.active .zoomStage {
+  color: var(--tint);
+}
+.focusStep strong {
+  grid-column: 1/-1;
+  font-size: 16px;
+  color: #172a3c;
+  line-height: 1.4;
+  letter-spacing: -0.23px;
+  font-weight: 700;
+}
+.stageSub {
+  grid-column: 1/-1;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #415971;
+}
+.stepLabel {
+  color: var(--tint);
+  font-size: 11.5px;
+  font-weight: 760;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  min-height: 22px;
+}
+.stepDot {
+  position: absolute;
+  inset-inline-start: 6px;
+  top: 12px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--tint);
+  color: white;
+  font-size: 13px;
+  font-weight: 720;
+  width: 27px;
+  height: 27px;
+  box-shadow: 0 0 0 3px white;
+}
+.rideFare {
+  font-weight: 650;
+  font-size: 13px;
+  color: #263951;
+}
+.zoomStage {
+  grid-column: 3;
+  color: #8193a3;
+}
+.step-change .focusStep strong {
+  color: #964611;
+}
+.changeBody small,
+.walkBody small,
+.rideBody small,
+.before {
+  display: block;
+  color: #5f7081;
+  font-size: 12.5px;
+  margin-top: 6px;
+}
+.rideBody details {
+  background: #f5f7f9;
+  margin: 10px 0;
+  border-radius: 9px;
+  font-size: 13px;
+}
+.rideBody summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  padding: 9px 10px;
+  cursor: pointer;
+  color: #405971;
+  list-style: none;
+}
+.rideBody summary::-webkit-details-marker {
+  display: none;
+}
+.rideBody details[open] svg {
+  transform: rotate(180deg);
+}
+.rideBody ol {
+  margin: 0;
+  padding: 0 11px 9px 0;
+  padding-inline: 36px 11px;
+  color: #425971;
+}
+.rideBody li {
+  padding: 3px 0;
+}
+.rideBody small {
+  display: inline;
+}
+.rideBody .warning {
+  margin-top: 8px;
+}
+.before b {
+  color: #3d546e;
+  font-weight: 580;
+}
+.alight {
+  margin: 7px 0;
+  align-items: baseline;
+  font-size: 14px;
+}
+.alight svg {
+  color: var(--tint);
+  align-self: flex-start;
+  margin-top: 2px;
+}
+.walkBody a {
+  font-size: 13px;
+  margin-top: 9px;
+  width: fit-content;
+}
+.sumrow {
+  padding: 14px 0 12px;
+  border-top: 1px solid var(--border);
+  margin-top: 9px;
+}
+.noteBox {
+  padding: 14px;
+  color: #526473;
+  font-size: 12.5px;
+  background: #f5f8fa;
+  border-radius: 12px;
+  line-height: 1.55;
+}
+.noteBox button {
+  margin-top: 8px;
+}
+.stepTag {
+  position: absolute;
+  background: white;
+  color: #182d44;
+  border-radius: 22px;
+  font-size: 13px;
+  white-space: nowrap;
+  transform: translate(-50%, calc(-100% - 12px));
+  padding: 4px 11px 4px 4px;
+  box-shadow: 0 2px 9px #101d3540;
+  cursor: pointer;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.stepTag b {
+  background: var(--c);
+  border-radius: 50%;
+  color: white;
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+}
+.stepTag span {
+  max-width: 142px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.stepTag:after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 6px solid transparent;
+  border-top-color: white;
+}
+.stepTag.lower {
+  transform: translate(-50%, 12px);
+}
+.stepTag.lower:after {
+  top: auto;
+  bottom: 100%;
+  border-color: transparent;
+  border-bottom-color: white;
+}
+.mapOverview {
+  position: absolute;
+  top: 20px;
+  inset-inline-start: 20px;
+  padding: 12px 15px;
+  gap: 7px;
+  font-weight: 650;
+  font-size: 13px;
+}
+.mapGuide {
+  position: absolute;
+  left: 50%;
+  bottom: 36px;
+  transform: translateX(-50%);
+  width: min(450px, calc(100% - 36px));
+  padding: 14px 16px;
+  gap: 13px;
+  border-radius: 17px;
+  box-shadow:
+    0 6px 26px #132f481d,
+    0 2px 6px #132f4810;
+}
+.mapGuide > div {
+  min-width: 0;
+  flex: 1;
+}
+.mapGuide small {
+  font-size: 12px;
+  font-weight: 700;
+  display: block;
+  margin-bottom: 3px;
+}
+.mapGuide strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 680;
+  letter-spacing: -0.25px;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.nextStep,
+.prevStep {
+  font-size: 14px;
+  justify-content: center;
+  font-weight: 650;
+  border-radius: 11px;
+  background: #edf4f3;
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+}
+.nextStep {
+  width: auto;
+  color: white;
+  background: #007d5f;
+  padding: 0 12px;
+}
+.nextStep:hover {
+  background: #00664d;
+}
+[dir="rtl"] :is(.nextStep, .prevStep) svg:last-child {
+  transform: scaleX(-1);
+}
+@media (max-width: 860px) {
+  .withTrip .cityMap {
+    order: -1;
+    position: sticky;
+    top: var(--head);
+    z-index: 6;
+    height: clamp(250px, 37dvh, 325px);
+    margin-top: -23px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 11px #1c364014;
+  }
+  .withTrip .tools {
+    top: 8px;
+    right: 9px;
+    gap: 6px;
+  }
+  .withTrip .tools button {
+    width: 34px;
+    height: 34px;
+  }
+  .mapGuide {
+    padding: 8px 10px;
+    bottom: 20px;
+    gap: 8px;
+    border-radius: 13px;
+    width: min(420px, calc(100% - 22px));
+  }
+  .mapGuide small {
+    font-size: 10.5px;
+  }
+  .mapGuide strong {
+    font-size: 13px;
+  }
+  .nextStep,
+  .prevStep {
+    font-size: 13px;
+    height: 35px;
+    border-radius: 9px;
+  }
+  .prevStep {
+    width: 32px;
+  }
+  .nextStep {
+    padding: 0 8px;
+  }
+  .mapOverview {
+    top: 9px;
+    inset-inline-start: 9px;
+    font-size: 11px;
+    padding: 8px 9px;
+  }
+  .stepTag {
+    font-size: 11px;
+    padding: 3px 7px 3px 3px;
+    gap: 4px;
+    transform: translate(-50%, calc(-100% - 6px));
+  }
+  .stepTag b {
+    font-size: 11px;
+    width: 19px;
+    height: 19px;
+  }
+  .stepTag span {
+    max-width: 90px;
+  }
+  .stepTag.lower {
+    transform: translate(-50%, 6px);
+  }
+  .withTrip .smallTitle {
+    font-size: 19px;
+  }
+  .withTrip .credit {
+    font-size: 7.5px;
+  }
+  .withTrip .lineTag {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+  .withTrip .roadmap {
+    padding-bottom: 8vh;
+  }
+  .homeControls button {
+    font-size: 12px;
+    padding: 9px 8px;
+    gap: 4px;
+  }
+}
+@media (max-width: 380px) {
+  .homeControls button {
+    font-size: 11px;
+    padding: 9px 6px;
+  }
+  .tripBrief {
+    padding: 12px;
+  }
+  .briefTop strong {
+    font-size: 18px;
+  }
+  .briefStats {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .howRow h2 {
+    font-size: 16px;
+  }
+  .stopStep {
+    padding-inline: 41px 5px;
+  }
+}
+@media (max-height: 580px) and (max-width: 860px) {
+  .withTrip .cityMap {
+    position: relative;
+    top: auto;
+  }
+}
+.firstAfter {
+  font-size: 13px;
+  margin-top: 7px;
+  color: #485f71;
+}
+.firstAfter b {
+  font-weight: 580;
+}
+.bill,
+.bill span {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.bill {
+  gap: 5px 18px;
+  color: #294b54;
+  font-size: 12px;
+  padding-bottom: 11px;
+}
+.bill span {
+  gap: 5px;
+}
+.bill i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+.stepTag.actionTag b {
+  width: auto;
+  padding: 0 8px;
+  font-size: 11px;
+  border-radius: 13px;
+}
+.stepTag.actionTag span {
+  white-space: normal;
+  text-align: center;
+  width: max-content;
+  max-width: 158px;
+  line-height: 1.25;
+}
+.placeLabel span {
+  position: absolute;
+  transform: translate(-50%, 0);
+  width: max-content;
+  max-width: 145px;
+  text-align: center;
+  font-size: 11px;
+  line-height: 1.3;
+  font-weight: 560;
+  color: #607080;
+  text-shadow:
+    0 1px white,
+    0 -1px white,
+    1px 0 white,
+    -1px 0 white;
+}
+.placeLabel span:before {
+  content: "";
+  display: block;
+  margin: 0 auto 3px;
+  width: 6px;
+  height: 6px;
+  border: 1px solid white;
+  background: #81919e;
+  border-radius: 50%;
+}
+@media (max-width: 860px) {
+  .stepTag.actionTag b {
+    padding: 0 5px;
+    font-size: 10px;
+  }
+  .stepTag.actionTag span {
+    max-width: 84px;
+  }
+  .bill {
+    gap: 6px 10px;
+    font-size: 11px;
+  }
+}

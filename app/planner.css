@@ -1,0 +1,593 @@
+/* The journey form is the landing view. Keep the endpoints and search action together. */
+.searchIntro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 -4px 22px 0;
+  min-height: 110px;
+}
+.searchIntro h1 {
+  font-size: clamp(32px, 2.85vw, 40px);
+  letter-spacing: -1.65px;
+  line-height: 1.18;
+}
+.searchIntro h1 span {
+  color: #008663;
+}
+.searchIntro p {
+  font-size: 15px;
+  line-height: 1.5;
+  max-width: 183px;
+  color: #566b7b;
+  margin-top: 9px;
+}
+.karachiArt {
+  width: 48%;
+  height: auto;
+  flex-shrink: 0;
+  align-self: flex-end;
+  max-width: 222px;
+  overflow: visible;
+}
+.tripSearch aside {
+  background: linear-gradient(180deg, #f1fbf7 0, #fff 196px);
+  padding-top: clamp(22px, 4vh, 48px);
+}
+.urdu .searchIntro h1 {
+  letter-spacing: 0;
+  font-size: 30px;
+}
+.urdu .karachiArt {
+  transform: scaleX(-1);
+}
+.tripSearch .pair {
+  gap: 0;
+  background: white;
+  border: 1.5px solid #d4dfdf;
+  box-shadow:
+    0 3px 10px #193f4a09,
+    0 14px 34px #153c3405;
+  border-radius: 20px;
+}
+.tripSearch .pair:focus-within {
+  border-color: #02936e;
+  box-shadow:
+    0 0 0 3px #0b976f0d,
+    0 6px 20px #153c3408;
+}
+.tripSearch .field {
+  border: 0;
+  box-shadow: none;
+  height: 81px;
+  padding-inline: 19px 62px;
+  gap: 15px;
+}
+.tripSearch .field:first-child:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  height: 1px;
+  inset-inline: 56px 62px;
+  background: #dfe6e7;
+}
+.tripSearch .field label span {
+  font-size: 12px;
+  letter-spacing: 0.3px;
+  font-weight: 610;
+  color: #637686;
+}
+.tripSearch .field.active label span {
+  color: #007558;
+}
+.tripSearch .field input {
+  font-size: 17px;
+  padding: 0;
+  font-weight: 600;
+  letter-spacing: -0.2px;
+}
+.tripSearch .field input::placeholder {
+  color: #7b8c9a;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+.tripSearch .connector {
+  inset-inline-start: 29px;
+  top: 56px;
+  height: 50px;
+  background: repeating-linear-gradient(#a8b9be 0 3px, transparent 3px 7px);
+}
+.tripSearch .swap {
+  inset-inline-end: 15px;
+  width: 39px;
+  height: 39px;
+  color: #007b5d;
+  background: #f1faf7;
+  border-color: #cfebe2;
+  box-shadow: none;
+}
+.tripSearch .swap:hover {
+  background: #e0f3eb;
+}
+.tripSearch .clear {
+  width: 29px;
+  margin-inline-end: -8px;
+}
+.tripSearch .suggestions {
+  inset-inline: -1px;
+  box-shadow:
+    0 14px 32px #13253b1c,
+    0 2px 8px #13253b09;
+  border-radius: 16px;
+  padding: 6px;
+}
+.suggestions .typeHint {
+  font-size: 12px;
+  color: #546a77;
+  padding: 7px 10px 11px;
+  border-bottom: 1px solid #e4ebee;
+  line-height: 1.4;
+}
+.suggestions .sentenceSearch {
+  font-weight: 650;
+}
+.suggestions .sentenceSearch small {
+  font-weight: 500;
+}
+.tripSearch .homeControls {
+  margin: 15px 0 0;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.tripSearch .homeControls button {
+  background: #f6f9f9;
+  color: #304d5a;
+  font-size: 12.5px;
+  font-weight: 560;
+  padding: 9px 12px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+.homeControls button svg {
+  color: #008160;
+}
+.tripSearch .homeControls button:hover {
+  background: #e4f5ef;
+}
+.tripSearch .optionsButton {
+  margin: 22px 0 17px;
+  gap: 8px;
+  font-size: 14px;
+}
+.prefSummary {
+  margin-inline-start: auto;
+  font-size: 12.5px;
+  font-weight: 475;
+  color: #59707e;
+}
+.tripSearch .optionsButton svg:last-child {
+  margin-inline-start: 1px;
+}
+.tripSearch .prefs {
+  gap: 15px;
+  border: 1px solid #e6efed;
+}
+.tripSearch .planPick {
+  margin: 0;
+  justify-content: space-between;
+}
+.tripSearch .planPick select {
+  background: white;
+  border: 1px solid #dae5e2;
+  max-width: 62%;
+}
+.searchGo {
+  height: 56px;
+  background: #00835f;
+  font-size: 16px;
+  letter-spacing: -0.12px;
+  border-radius: 15px;
+  box-shadow:
+    0 4px 9px #00835f21,
+    0 10px 22px #007e550b;
+}
+.searchGo:hover {
+  background: #006f52;
+}
+.searchNote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #647788;
+  margin: 15px 0 0;
+}
+.searchNote button {
+  color: #007a58;
+  font-weight: 600;
+}
+.searchNote button:before {
+  content: "·";
+  padding-inline-end: 6px;
+  color: #647788;
+}
+.searchNote button:hover {
+  text-decoration: underline;
+}
+.exploreLinks {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 11px;
+  padding: 23px 0 0;
+  margin: 26px 0 0;
+  border-top: 1px solid #e7edee;
+}
+.exploreLinks button {
+  display: flex;
+  text-align: start;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid #e2e9e9;
+  border-radius: 15px;
+  padding: 13px 11px;
+  transition:
+    box-shadow 0.15s,
+    background 0.15s;
+}
+.exploreLinks button:hover {
+  background: #f9fcfb;
+  box-shadow: 0 2px 9px #2557520e;
+}
+.exploreLinks button > span:first-child {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 11px;
+  background: #edf3ff;
+  color: #3966bd;
+}
+.exploreLinks button + button > span:first-child {
+  background: #fff3df;
+  color: #bb6818;
+}
+.exploreLinks b,
+.exploreLinks small {
+  display: block;
+}
+.exploreLinks b {
+  font-size: 13.5px;
+  letter-spacing: -0.2px;
+}
+.exploreLinks small {
+  margin-top: 3px;
+  font-size: 12px;
+}
+.exploreLinks button > svg {
+  margin-inline-start: auto;
+  color: #7c8d9a;
+}
+.urdu .exploreLinks button > svg,
+.urdu .ticketStops .flow {
+  transform: scaleX(-1);
+}
+.tripSearch .section {
+  margin: 25px auto 0;
+  padding-top: 19px;
+}
+/* Results lead with the cost, each boarding and the transfer, including on small screens. */
+.withTrip .tripBrief {
+  background: #f2faf7;
+  padding: 0;
+  border-radius: 18px;
+  border: 1px solid #cbe7df;
+  overflow: hidden;
+}
+.tripBrief .briefTop {
+  padding: 15px 16px 13px;
+  gap: 12px;
+}
+.briefTop > div {
+  display: grid;
+  gap: 3px;
+}
+.briefTop > div > span {
+  font-size: 12px;
+  font-weight: 560;
+  color: #4c675f;
+}
+.briefTop > div strong {
+  font-size: 25px;
+  letter-spacing: -0.7px;
+  line-height: 1.25;
+  font-weight: 770;
+}
+.changePill,
+.quickTransfer,
+.ticketHeader,
+.busNumber {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.changePill {
+  color: #006c50;
+  background: #ddf4ea;
+  padding: 7px 10px;
+  font-size: 12.5px;
+  font-weight: 640;
+  border-radius: 18px;
+}
+.rideSummary {
+  margin: 0 8px;
+  background: white;
+  border: 1px solid #dfede9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.rideTicket {
+  display: block;
+  width: 100%;
+  padding: 13px 12px;
+  text-align: start;
+}
+.rideTicket:hover,
+.rideTicket[aria-pressed="true"] {
+  background: #f7fafc;
+}
+.ticketHeader {
+  flex-wrap: wrap;
+  gap: 6px 8px;
+}
+.ticketHeader strong {
+  font-size: 13px;
+  font-weight: 610;
+  color: #395265;
+}
+.busNumber {
+  font-size: 14px;
+  font-weight: 660;
+  color: white;
+  border-radius: 7px;
+  padding: 5px 9px;
+  gap: 5px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.perFare {
+  margin-inline-start: auto;
+  font-size: 13px;
+  color: #19374a;
+}
+.ticketStops {
+  display: block;
+  color: #122d43;
+  font-size: 14px;
+  line-height: 1.45;
+  font-weight: 670;
+  margin-top: 8px;
+}
+.ticketStops .flow {
+  display: inline-block;
+  color: #637581;
+  margin: 0 2px;
+}
+.rideTicket small {
+  font-size: 12.5px;
+  margin-top: 3px;
+  display: block;
+  line-height: 1.45;
+}
+.quickTransfer {
+  width: 100%;
+  font-size: 12px;
+  text-align: start;
+  font-weight: 600;
+  padding: 8px 13px;
+  background: #fff6e9;
+  color: #945115;
+}
+.quickTransfer:hover {
+  background: #ffedcf;
+}
+.tripBrief .briefStats {
+  margin: 12px 16px 11px;
+  gap: 7px 16px;
+  font-size: 12.5px;
+}
+.tripBrief .briefBottom {
+  margin: 0 16px;
+  padding: 10px 0;
+}
+@media (min-width: 861px) and (max-height: 790px) {
+  .tripSearch aside {
+    padding-top: 20px;
+  }
+  .searchIntro {
+    min-height: 90px;
+    margin-bottom: 16px;
+  }
+  .karachiArt {
+    max-width: 168px;
+  }
+  .tripSearch .optionsButton {
+    margin: 16px 0;
+  }
+  .exploreLinks {
+    padding-top: 18px;
+    margin-top: 19px;
+  }
+}
+@media (max-width: 860px) {
+  .tripSearch {
+    background: linear-gradient(#f0faf6, #fff 180px);
+  }
+  .searchIntro {
+    min-height: 85px;
+    margin: -4px 0 14px;
+  }
+  .searchIntro h1 {
+    font-size: 32px;
+  }
+  .searchIntro p {
+    font-size: 14px;
+    margin-top: 6px;
+  }
+  .karachiArt {
+    max-width: 165px;
+    width: 46%;
+  }
+  .tripSearch .field {
+    height: 71px;
+    padding-inline: 16px 56px;
+  }
+  .tripSearch .field:first-child:after {
+    inset-inline: 54px 61px;
+  }
+  .tripSearch .connector {
+    top: 50px;
+    height: 41px;
+    inset-inline-start: 26px;
+  }
+  .tripSearch .field input {
+    font-size: 16px;
+  }
+  .tripSearch .homeControls {
+    gap: 7px;
+    margin-top: 13px;
+  }
+  .tripSearch .homeControls button {
+    font-size: 12px;
+    padding: 9px 10px;
+  }
+  .tripSearch .optionsButton {
+    margin: 14px 0 13px;
+  }
+  .tripSearch .section {
+    order: 0;
+    margin: 19px 0 0;
+  }
+  .tripSearch .exploreLinks {
+    margin-top: 16px;
+    padding-top: 15px;
+    gap: 10px;
+  }
+  .exploreLinks button {
+    padding: 10px;
+    gap: 7px;
+  }
+  .exploreLinks b {
+    font-size: 13px;
+  }
+  .exploreLinks small {
+    font-size: 11px;
+  }
+  .searchNote {
+    font-size: 11.5px;
+    margin-top: 12px;
+  }
+  .tripSearch .cityMap {
+    margin-top: 18px;
+  }
+  .withTrip {
+    padding-top: 15px;
+  }
+  .withTrip .roadmap {
+    display: contents;
+  }
+  .withTrip aside > .row,
+  .withTrip .smallTitle,
+  .withTrip .tripBrief,
+  .withTrip .alternates {
+    order: -2;
+  }
+  .withTrip .cityMap {
+    order: -1;
+    margin-top: 18px;
+    margin-bottom: 0;
+  }
+  .withTrip .noteBox {
+    margin-bottom: 30px;
+  }
+  .withTrip .smallTitle {
+    margin: 11px 0 15px;
+  }
+  .withTrip .briefTop > div strong {
+    font-size: 22px;
+  }
+  .withTrip .briefStats {
+    gap: 6px 13px;
+  }
+  .withTrip .journeySteps,
+  .withTrip .sumrow,
+  .withTrip .howRow {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .tripBrief .briefTop {
+    padding: 12px 14px;
+  }
+  .tripSearch .suggestions {
+    overscroll-behavior: contain;
+  }
+}
+@media (max-width: 390px) {
+  .tripSearch .homeControls {
+    gap: 4px;
+    justify-content: space-between;
+  }
+  .tripSearch .homeControls button {
+    font-size: 11.5px;
+    padding: 8px 6px;
+  }
+  .exploreLinks button > span:first-child {
+    width: 31px;
+    height: 31px;
+  }
+  .exploreLinks button {
+    padding: 9px 7px;
+  }
+  .searchIntro h1 {
+    font-size: 30px;
+  }
+  .prefSummary {
+    font-size: 11.5px;
+  }
+  .tripBrief .briefBottom {
+    margin-inline: 11px;
+  }
+  .tripBrief .briefBottom,
+  .tripBrief .briefBottom button,
+  .tripBrief .briefStats {
+    font-size: 11.5px;
+  }
+  .tripBrief .briefStats {
+    margin-inline: 12px;
+  }
+  .withTrip .briefTop > div strong {
+    font-size: 20px;
+  }
+  .perFare {
+    font-size: 12px;
+  }
+  .rideTicket {
+    padding: 11px 9px;
+  }
+}
+@media (max-width: 355px) {
+  .exploreLinks button > svg {
+    display: none;
+  }
+  .tripSearch .homeControls button {
+    font-size: 11px;
+  }
+  .tripSearch .homeControls svg {
+    width: 14px;
+  }
+  .tripSearch .optionsButton {
+    gap: 5px;
+    font-size: 13px;
+  }
+}

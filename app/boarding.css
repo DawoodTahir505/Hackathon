@@ -1,0 +1,766 @@
+/* Destination search and local service boards */
+:root {
+  --panel: clamp(386px, 32vw, 452px);
+  --pad: 24px;
+  --inset: calc(var(--panel) + 40px);
+  --quiet: #586f7d;
+  --teal: #00795b;
+}
+.tripSearch .searchIntro {
+  margin: 0 0 17px;
+  min-height: 84px;
+}
+.searchIntro > div {
+  min-width: 0;
+}
+.tripSearch .searchIntro h1 {
+  font-size: clamp(27px, 2.12vw, 32px);
+  letter-spacing: -1.25px;
+  line-height: 1.23;
+}
+.tripSearch .searchIntro p {
+  font-size: 14px;
+  font-weight: 430;
+  line-height: 1.45;
+  margin-top: 6px;
+  max-width: 208px;
+  text-wrap: balance;
+}
+.tripSearch .karachiArt {
+  width: 40%;
+  align-self: center;
+  margin-inline-end: -4px;
+}
+.urdu .searchIntro h1 {
+  font-size: 24px;
+  letter-spacing: 0;
+}
+.tripSearch .pair {
+  border-radius: 16px;
+  background: #fbfcfc;
+  border-color: #dce5e5;
+  box-shadow: none;
+}
+.tripSearch .field {
+  height: 70px;
+  padding-inline: 16px 58px;
+  gap: 12px;
+}
+.tripSearch .field:first-child:after {
+  inset-inline: 50px 56px;
+}
+.tripSearch .field:first-child .target {
+  color: var(--green);
+}
+.tripSearch .startDot {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #617486;
+  margin-inline: 3px;
+}
+.tripSearch .startDot:after {
+  width: 6px;
+  height: 6px;
+  background: #617486;
+}
+.tripSearch .connector {
+  inset-inline-start: 26px;
+  top: 50px;
+  height: 42px;
+  width: 2px;
+  background: repeating-linear-gradient(#a3adb6 0 2px, transparent 2px 6px);
+}
+.tripSearch .field label {
+  gap: 3px;
+}
+.tripSearch .field input {
+  font-size: 16px;
+  font-weight: 595;
+}
+.tripSearch .field label span {
+  text-transform: none;
+  letter-spacing: 0;
+  color: #48606f;
+  font-size: 12px;
+}
+.tripSearch .field input::placeholder {
+  font-weight: 430;
+  color: #748494;
+}
+.tripSearch .swap {
+  background: white;
+  color: var(--teal);
+  border-color: #dce8e3;
+  box-shadow: 0 2px 5px #2046470a;
+  inset-inline-end: 13px;
+  width: 36px;
+  height: 36px;
+}
+.tripSearch .swap:hover {
+  background: #dcf6ed;
+}
+.quickTools,
+.quickTools button,
+.plannerLinks,
+.plannerLinks button,
+.boardHeading,
+.stopTools,
+.stopTools button,
+.stopTools a,
+.serviceName,
+.serviceName b,
+.boardExpand,
+.otherStops button,
+.boardFoot,
+.stopCaption,
+.boardAt,
+.boardingActions,
+.boardingActions button,
+.boardingActions a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.quickTools {
+  margin: 13px 0;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+}
+.quickTools button,
+.stopTools button,
+.stopTools a,
+.plannerLinks button,
+.boardExpand,
+.boardingActions button,
+.boardingActions a {
+  font-size: 13px;
+  font-weight: 620;
+  color: var(--teal);
+  padding: 8px 4px;
+  border-radius: 8px;
+  line-height: 1.3;
+}
+.quickTools .optsToggle {
+  margin-inline-start: auto;
+  color: #465d6c;
+}
+.quickTools .optsToggle b {
+  border-radius: 50%;
+  padding: 2px 6px;
+  background: #daefe6;
+  color: #096851;
+}
+.quickTools button:hover,
+.stopTools button:hover,
+.stopTools a:hover,
+.plannerLinks button:hover,
+.boardExpand:hover,
+.boardingActions button:hover,
+.boardingActions a:hover {
+  background: #e8f8f1;
+  text-decoration: none;
+}
+.tripSearch .homeControls {
+  padding: 0 0 12px;
+  margin-top: 0;
+}
+.tripSearch .homeControls button {
+  border-radius: 10px;
+  font-size: 12px;
+  padding: 8px;
+}
+.tripSearch .searchGo {
+  position: relative;
+  border-radius: 13px;
+  min-height: 52px;
+  height: 52px;
+  font-size: 16px;
+  box-shadow: 0 4px 12px #06563a17;
+}
+.searchGo > .flow {
+  position: absolute;
+  inset-inline-end: 19px;
+}
+.plannerLinks {
+  padding-top: 17px;
+  justify-content: center;
+  gap: 18px;
+}
+.plannerLinks > span {
+  height: 15px;
+  width: 1px;
+  background: #dce4e6;
+}
+.plannerLinks button {
+  color: #4e6370;
+  font-size: 13px;
+  font-weight: 530;
+}
+.tripSearch .section {
+  margin-top: 20px;
+  padding-top: 17px;
+}
+.tripSearch .section h2 {
+  font-size: 15px;
+}
+.tripSearch .section .textBtn {
+  font-size: 12px;
+}
+.tripSearch .section .recent {
+  padding: 10px 0;
+}
+.tripSearch .section .recent:last-child {
+  padding-bottom: 0;
+}
+.tripSearch .section .mini {
+  width: 36px;
+  height: 36px;
+  background: #f0f7f4;
+}
+.tripSearch .section .mini svg {
+  width: 18px;
+}
+.tripSearch .section .recent b {
+  font-size: 13px;
+}
+.tripSearch .section .recent small {
+  font-size: 12px;
+}
+.tripSearch .suggestions {
+  scrollbar-width: thin;
+}
+.tripSearch .suggestions button {
+  min-height: 40px;
+}
+.tripSearch .suggestions p {
+  line-height: 1.5;
+}
+.tripSearch .suggestions .sentenceSearch {
+  font-size: 15px;
+}
+.tripSearch .suggestions .sentenceSearch small {
+  margin-top: 4px;
+}
+.tripSearch .typeHint {
+  color: #657786;
+}
+.tripSearch.hasPlace .searchIntro {
+  min-height: 0;
+  margin-bottom: 15px;
+}
+.tripSearch.hasPlace .searchIntro h1 {
+  font-size: 23px;
+  letter-spacing: -0.7px;
+}
+.tripSearch.hasPlace .searchIntro p,
+.tripSearch.hasPlace .karachiArt {
+  display: none;
+}
+.tripSearch.hasPlace .quickTools {
+  margin: 8px 0;
+}
+.tripSearch.hasPlace .searchGo {
+  height: 47px;
+  min-height: 47px;
+  font-size: 14px;
+}
+.stopBoard,
+.boardEmpty {
+  border-top: 1px solid #e4ebe8;
+  padding-top: 19px;
+  margin: 21px 0 0;
+  scroll-margin-top: calc(var(--head) + 12px);
+}
+.boardHeading {
+  gap: 10px;
+  justify-content: space-between;
+}
+.boardHeading h2 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.boardHeading > span {
+  border-radius: 16px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 650;
+  background: #e1f6ee;
+  color: #006648;
+}
+.boardNote {
+  color: #5b6e7f;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 6px;
+}
+.stopTools {
+  margin: 4px 0 7px;
+  gap: 14px;
+}
+.stopTools button,
+.stopTools a {
+  font-size: 12.5px;
+}
+.serviceRows {
+  border-radius: 15px;
+  border: 1px solid #dee7e7;
+  overflow: hidden;
+  background: white;
+}
+.serviceRow {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 13px 12px;
+  text-align: start;
+  padding-inline-end: 31px;
+  transition: background 0.15s;
+}
+.serviceRow > svg {
+  position: absolute;
+  inset-inline-end: 9px;
+  top: calc(50% - 8px);
+  color: #8196a5;
+}
+.serviceRow:hover,
+.otherStops button:hover {
+  background: #f4faf8;
+}
+.serviceRow + .serviceRow {
+  border-top: 1px solid #e6ebed;
+}
+.serviceName {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.serviceName b {
+  border-radius: 7px;
+  padding: 6px 8px;
+  color: white;
+  font-size: 13px;
+  font-weight: 660;
+  gap: 5px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+.serviceName > span {
+  font-size: 12px;
+  font-weight: 535;
+  color: #506375;
+}
+.serviceName strong {
+  margin-inline-start: auto;
+  font-size: 13px;
+  font-weight: 680;
+}
+.serviceEnds {
+  display: block;
+  line-height: 1.45;
+  font-size: 13px;
+  margin-top: 7px;
+  color: #273c51;
+  font-weight: 510;
+}
+.serviceEnds svg {
+  color: #778a9b;
+  margin: 0 3px;
+  vertical-align: middle;
+}
+.serviceRow small {
+  font-size: 11.5px;
+  color: #956022;
+  display: block;
+  margin-top: 4px;
+}
+.boardExpand {
+  justify-content: center;
+  width: 100%;
+  margin: 6px 0;
+}
+.otherStops {
+  margin-top: 14px;
+}
+.otherStops h3 {
+  font-weight: 660;
+  color: #25394b;
+  font-size: 14px;
+  margin: 0 0 6px;
+}
+.otherStops button {
+  border-radius: 10px;
+  gap: 10px;
+  width: 100%;
+  text-align: start;
+  padding: 9px 4px;
+}
+.letter,
+.stopLetter span {
+  color: #116b59;
+  background: #e4f6ef;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+  font-weight: 720;
+  flex-shrink: 0;
+}
+.otherStops button b,
+.otherStops button small {
+  display: block;
+}
+.otherStops button b {
+  font-size: 13px;
+  font-weight: 610;
+}
+.otherStops button small {
+  font-size: 11.5px;
+  margin-top: 2px;
+}
+.otherStops button > span:nth-child(3) {
+  margin-inline-start: auto;
+  font-size: 12px;
+  color: #465d6c;
+  white-space: nowrap;
+}
+.otherStops button > svg {
+  color: #7c91a1;
+}
+.boardFoot {
+  margin-top: 14px;
+  color: #617485;
+  font-size: 12px;
+  line-height: 1.55;
+  align-items: flex-start;
+}
+.boardFoot svg {
+  margin-top: 3px;
+}
+.boardEmpty {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+}
+.boardEmpty p {
+  font-size: 13px;
+}
+.boardEmpty button {
+  color: var(--green);
+  font-size: 13px;
+  font-weight: 620;
+}
+.stopLetter span {
+  border: 2px solid white;
+  background: #234562;
+  color: #fff;
+  box-shadow: 0 3px 10px #13284030;
+}
+.stationName {
+  position: absolute;
+  border-radius: 10px;
+  padding: 8px 12px;
+  background: var(--c);
+  color: white;
+  box-shadow: 0 3px 12px #172e4033;
+  font-size: 13px;
+  font-weight: 660;
+  line-height: 1.25;
+  width: max-content;
+  max-width: 200px;
+  transform: translate(-50%, calc(-100% - 15px));
+  text-align: center;
+  border: 2px solid #fff;
+}
+.stationName:after {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -6px;
+  content: "";
+  border: 6px solid transparent;
+  border-top-color: var(--c);
+}
+.stopCaption {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 13px 16px;
+  gap: 12px;
+  max-width: calc(100% - 25px);
+  width: max-content;
+  text-align: start;
+}
+.stopCaption strong,
+.stopCaption small {
+  display: block;
+  line-height: 1.4;
+}
+.stopCaption strong {
+  font-size: 14px;
+}
+.stopCaption small {
+  font-size: 12px;
+  margin-top: 3px;
+}
+.stopCaption > a {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.stopCaption > svg {
+  color: #00785b;
+}
+.stopCaption > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.boardAt {
+  gap: 12px;
+  align-items: baseline;
+  margin-top: 10px;
+  font-size: 14px;
+}
+.boardAt > span {
+  display: inline-block;
+  flex: 0 0 65px;
+  color: #516575;
+  font-size: 12.5px;
+  font-weight: 485;
+}
+.boardAt > b {
+  font-weight: 700;
+}
+.alightAt {
+  margin-top: 4px;
+}
+.alightAt > b {
+  font-weight: 580;
+}
+.busLeg .rideTicket {
+  padding-bottom: 7px;
+}
+.busLeg .rideTicket small {
+  margin-top: 6px;
+}
+.boardingActions {
+  padding: 0 10px 9px;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+.boardingActions button,
+.boardingActions a {
+  font-size: 12.5px;
+}
+.urdu :is(.otherStops, .serviceRow, .stopCaption) > svg:last-child {
+  transform: scaleX(-1);
+}
+@media (min-width: 861px) {
+  .tripSearch {
+    display: block;
+    height: calc(100dvh - var(--head));
+    overflow: hidden;
+  }
+  .tripSearch .cityMap {
+    position: absolute;
+    inset: 0;
+  }
+  .tripSearch aside {
+    position: absolute;
+    inset-inline-start: var(--pad);
+    top: var(--pad);
+    width: var(--panel);
+    z-index: 4;
+    max-height: calc(100% - var(--pad) * 2);
+    border-radius: 23px;
+    border: 1px solid #dce5e7;
+    background: linear-gradient(178deg, #f4fdf9 0, #fff 142px);
+    box-shadow:
+      0 14px 49px #19324521,
+      0 2px 8px #1630430e;
+    padding: 24px 25px 19px;
+    overscroll-behavior: contain;
+  }
+  .tripSearch aside.open {
+    min-height: min(570px, calc(100% - var(--pad) * 2));
+  }
+  .tripSearch aside.open .suggestions {
+    max-height: 255px;
+  }
+  .tripSearch .mapLayers,
+  .tripSearch .mapOverview {
+    inset-inline-start: calc(var(--inset) + 5px);
+    top: var(--pad);
+  }
+  .tripSearch :is(.key, .mapTip, .stopCaption) {
+    left: calc(50% + var(--inset) / 2);
+  }
+  [dir="rtl"] .tripSearch :is(.key, .mapTip, .stopCaption) {
+    left: calc(50% - var(--inset) / 2);
+  }
+  .tripSearch .stopCaption {
+    max-width: calc(100% - var(--inset) - 40px);
+  }
+  .tripSearch .key {
+    gap: 16px;
+    font-size: 12.5px;
+    padding: 0 17px;
+    white-space: nowrap;
+  }
+  .tripSearch .prefs {
+    margin-bottom: 11px;
+  }
+}
+@media (min-width: 861px) and (max-width: 1030px) {
+  :root {
+    --panel: 355px;
+    --pad: 16px;
+  }
+  .tripSearch aside {
+    padding: 20px;
+  }
+  .tripSearch .searchIntro h1 {
+    font-size: 25px;
+  }
+  .tripSearch .key {
+    font-size: 11px;
+    gap: 8px;
+    padding: 0 12px;
+  }
+  .tripSearch .key button {
+    gap: 4px;
+  }
+}
+@media (max-width: 860px) {
+  .tripSearch {
+    padding-top: 18px;
+  }
+  .tripSearch .searchIntro {
+    min-height: 78px;
+    margin-bottom: 12px;
+  }
+  .tripSearch .searchIntro h1 {
+    font-size: 27px;
+  }
+  .tripSearch .karachiArt {
+    max-width: 148px;
+  }
+  .tripSearch .searchIntro p {
+    font-size: 13px;
+  }
+  .tripSearch .field {
+    height: 65px;
+  }
+  .tripSearch .connector {
+    top: 47px;
+    height: 36px;
+  }
+  .tripSearch .searchGo {
+    min-height: 49px;
+    height: 49px;
+  }
+  .quickTools {
+    margin: 9px 0;
+  }
+  .quickTools button {
+    font-size: 12.5px;
+  }
+  .plannerLinks {
+    padding-top: 10px;
+  }
+  .plannerLinks button {
+    font-size: 12px;
+  }
+  .tripSearch .section {
+    order: 3;
+    margin-bottom: 19px;
+  }
+  .tripSearch .section .recent {
+    margin: 0;
+  }
+  .tripSearch.hasPlace .searchIntro {
+    display: none;
+  }
+  .tripSearch.hasPlace .cityMap {
+    height: clamp(315px, 46dvh, 460px);
+    margin-top: 19px;
+  }
+  .stopBoard {
+    margin-top: 17px;
+    padding-top: 15px;
+  }
+  .stopCaption {
+    bottom: 26px;
+    padding: 10px 12px;
+  }
+  .stopCaption strong {
+    font-size: 13px;
+  }
+  .stopCaption small {
+    font-size: 11.5px;
+  }
+  .stopCaption > a {
+    font-size: 12px;
+  }
+  .boardingActions {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .boardAt {
+    font-size: 13.5px;
+    gap: 9px;
+  }
+  .boardingActions button,
+  .boardingActions a {
+    font-size: 12px;
+    gap: 5px;
+  }
+  .tripSearch .suggestions {
+    max-height: min(290px, 40dvh);
+    z-index: 8;
+  }
+  .tripSearch .field,
+  .tripSearch .pair {
+    scroll-margin-top: calc(var(--head) + 14px);
+  }
+}
+@media (max-width: 375px) {
+  .tripSearch .searchIntro h1 {
+    font-size: 24px;
+  }
+  .tripSearch .searchIntro p {
+    font-size: 12.5px;
+  }
+  .tripSearch .field {
+    padding-inline: 13px 52px;
+  }
+  .tripSearch .connector {
+    inset-inline-start: 23px;
+  }
+  .quickTools {
+    gap: 4px;
+  }
+  .quickTools button {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .serviceName strong {
+    font-size: 12px;
+  }
+  .boardingActions {
+    gap: 4px;
+  }
+}
+
+@media (max-width: 410px) {
+  .serviceName.longCode > span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
